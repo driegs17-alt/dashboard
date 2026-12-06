@@ -507,6 +507,25 @@
       "summary": "Finals week: Data Viz Project 3 Mon 3 PM, then both Type & Image finals Thu (submit Wed); riskiest: Podcast ReBrand Final Deliverables (Thu 12/3). Calendar couldn't be read, so reconnect it before saying yes.",
       "result": "agent/results/job-sunday-20261129.md",
       "agents": 1
+    },
+    {
+      "id": "job-sunday-20261206",
+      "type": "plan",
+      "item": {
+        "id": "sunday-plan-2026-12-06",
+        "title": "Week of Dec 7: your plan",
+        "course": "",
+        "due": null,
+        "url": "",
+        "note": ""
+      },
+      "status": "needs-you",
+      "requested": "2026-12-06T21:43:22Z",
+      "asked": "2026-12-06T21:43:22Z",
+      "question": "Add these 8 focus blocks to your calendar? Reply yes, or tell me what to change.",
+      "summary": "Last stretch: Pro Practices carousel final due Thu 12/10 11:30 AM (submit Wed night), plus Populism Timeline and Macro Midterm 2; riskiest: Pro Practices Final Submission. Calendar couldn't be read, so reconnect it before saying yes.",
+      "result": "agent/results/job-sunday-20261206.md",
+      "agents": 1
     }
   ]
 }
