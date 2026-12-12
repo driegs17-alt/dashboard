@@ -1,16 +1,5 @@
 {
   "source": "eLC calendar feed",
-  "synced": "2026-12-06T10:51:59Z",
-  "items": [
-    {
-      "id": "elc-6637-22631166",
-      "title": "Final Project: Final Submission",
-      "course": "ARGD 4115",
-      "due": "2026-12-10T16:30:00Z",
-      "hasTime": true,
-      "kind": "due",
-      "url": "https://uga.view.usg.edu/d2l/le/calendar/3953780/event/22631166/detailsview?ou=3953780#22631166",
-      "firstSeen": "2026-11-10T18:50:40Z"
-    }
-  ]
+  "synced": "2026-12-12T23:39:56Z",
+  "items": []
 }
