@@ -526,6 +526,25 @@
       "summary": "Last stretch: Pro Practices carousel final due Thu 12/10 11:30 AM (submit Wed night), plus Populism Timeline and Macro Midterm 2; riskiest: Pro Practices Final Submission. Calendar couldn't be read, so reconnect it before saying yes.",
       "result": "agent/results/job-sunday-20261206.md",
       "agents": 1
+    },
+    {
+      "id": "job-sunday-20261213",
+      "type": "plan",
+      "item": {
+        "id": "sunday-plan-2026-12-13",
+        "title": "Week of Dec 14: your plan",
+        "course": "",
+        "due": null,
+        "url": "",
+        "note": ""
+      },
+      "status": "needs-you",
+      "requested": "2026-12-13T21:43:04Z",
+      "asked": "2026-12-13T21:43:04Z",
+      "question": "Add these 7 focus blocks to your calendar? Reply yes, or tell me what to change.",
+      "summary": "Break week, nothing dated: submit Populism Timeline Mon, take Macro Midterm 2 Wed, Athens leads Thu, 2x4 Fri; riskiest: Populism Timeline (no date, dropbox may close). Calendar couldn't be read, so reconnect it before saying yes.",
+      "result": "agent/results/job-sunday-20261213.md",
+      "agents": 1
     }
   ]
 }
